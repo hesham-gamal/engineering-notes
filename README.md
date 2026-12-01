@@ -1,0 +1,15 @@
+# Engineering notes
+
+Practical notes from building enterprise web platforms and AI-powered products with **Angular**, **React** and **Node.js** — written by [Hesham Gamal](https://hesham-gamal.com), Senior Software Engineer.
+
+Each note was first published on [LinkedIn](https://www.linkedin.com/in/hesham-gamal-883905427/recent-activity/all/); this repository keeps the full text, the visuals and the sources in one searchable place. New notes are added automatically when a post goes live.
+
+| Date | Note | Topic | |
+|---|---|---|---|
+| Dec 1, 2026 | [Signal Forms in practice](notes/2026-12-01-signal-forms-in-practice/README.md) | Frontend | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7533454917303177218/) |
+| Nov 30, 2026 | [Frontend architecture for multi-role platforms](notes/2026-11-30-multi-role-architecture/README.md) | Architecture | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7533093296622018560/) |
+| Nov 29, 2026 | [Angular v22: three APIs now production-ready](notes/2026-11-29-angular-v22/README.md) | Frontend | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7532754220786188288/) |
+
+---
+
+Follow along on [LinkedIn](https://www.linkedin.com/in/hesham-gamal-883905427/recent-activity/all/) · [hesham-gamal.com](https://hesham-gamal.com) · [GitHub](https://github.com/hesham-gamal)
