@@ -6,6 +6,7 @@ Each note was first published on [LinkedIn](https://www.linkedin.com/in/hesham-g
 
 | Date | Note | Topic | |
 |---|---|---|---|
+| Dec 2, 2026 | [Five things to get right in any LLM chat interface](notes/2026-12-02-streaming-ai-chat/README.md) | AI | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7533817282691530752/) |
 | Dec 1, 2026 | [Signal Forms in practice](notes/2026-12-01-signal-forms-in-practice/README.md) | Frontend | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7533454917303177218/) |
 | Nov 30, 2026 | [Frontend architecture for multi-role platforms](notes/2026-11-30-multi-role-architecture/README.md) | Architecture | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7533093296622018560/) |
 | Nov 29, 2026 | [Angular v22: three APIs now production-ready](notes/2026-11-29-angular-v22/README.md) | Frontend | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7532754220786188288/) |
