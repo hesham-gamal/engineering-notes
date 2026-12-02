@@ -2,6 +2,8 @@
 
 `AI` · Dec 2, 2026 · [Originally posted on LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7533817282691530752/)
 
+<img src="cover.jpg" alt="Card titled &quot;LLM chat, done right&quot; (Five things that matter beyond the model) listing Keep the model behind your server; Stream into one message; Set text direction per message; Treat citations as part of the answer; Design for a stream that fails halfway. Footer note: &quot;The experience people judge is built in the interface.&quot;" width="420">
+
 Streaming an AI answer word by word looks simple in a demo. In a bilingual enterprise app, it's an architecture problem.
 
 I built the React.js and Node.js layers of an AI-powered archive assistant for the Riyadh Economic Forum — chat, document search, and source-cited answers in Arabic and English.
