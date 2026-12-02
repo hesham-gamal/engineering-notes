@@ -4,6 +4,8 @@ Practical notes from building enterprise web platforms and AI-powered products w
 
 Each note was first published on [LinkedIn](https://www.linkedin.com/in/hesham-gamal-883905427/recent-activity/all/); this repository keeps the full text, the visuals and the sources in one searchable place. New notes are added automatically when a post goes live.
 
+## Articles
+
 | Date | Note | Topic | |
 |---|---|---|---|
 | Dec 2, 2026 | [Five things to get right in any LLM chat interface](notes/2026-12-02-streaming-ai-chat/README.md) | AI | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7533829811685793792/) |
