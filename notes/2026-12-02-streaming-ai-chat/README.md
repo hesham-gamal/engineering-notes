@@ -1,6 +1,6 @@
 # Five things to get right in any LLM chat interface
 
-`AI` · Dec 2, 2026 · [Originally posted on LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7533817282691530752/)
+`AI` · Dec 2, 2026 · [Originally posted on LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7533829811685793792/)
 
 <img src="cover.jpg" alt="Card titled &quot;LLM chat, done right&quot; (Five things that matter beyond the model) listing Keep the model behind your server; Stream into one message; Set text direction per message; Treat citations as part of the answer; Design for a stream that fails halfway. Footer note: &quot;The experience people judge is built in the interface.&quot;" width="420">
 
@@ -33,4 +33,4 @@ If you've built an LLM chat UI, which part took more effort than you expected �
 
 ---
 
-[← All notes](../../README.md) · [Discuss on LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7533817282691530752/) · [hesham-gamal.com](https://hesham-gamal.com)
+[← All notes](../../README.md) · [Discuss on LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7533829811685793792/) · [hesham-gamal.com](https://hesham-gamal.com)
