@@ -4,6 +4,16 @@ Practical notes from building enterprise web platforms and AI-powered products w
 
 Each note was first published on [LinkedIn](https://www.linkedin.com/in/hesham-gamal-883905427/recent-activity/all/); this repository keeps the full text, the visuals and the sources in one searchable place. New notes are added automatically when a post goes live.
 
+## Quick Bytes
+
+Short visual tips, one a day. [See all 1 →](quick-bytes/README.md)
+
+<table>
+<tr>
+<td align="center" valign="top" width="25%"><a href="quick-bytes/01-add-a-server/README.md"><img src="quick-bytes/01-add-a-server/image.jpg" alt="Quick Byte #01: Slow system? Add a server?" width="190"></a><br><sub><b>#01</b> Slow system? Add a server?</sub></td>
+</tr>
+</table>
+
 ## Articles
 
 | Date | Note | Topic | |

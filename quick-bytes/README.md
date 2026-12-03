@@ -1,0 +1,15 @@
+# Quick Bytes
+
+One idea, one picture — short visual tips and comparisons on **Angular**, **React**, **Node.js**, **AI** and **architecture**, by [Hesham Gamal](https://hesham-gamal.com).
+
+A new one is posted on [LinkedIn](https://www.linkedin.com/in/hesham-gamal-883905427/recent-activity/all/) every morning and added here automatically — also on [YouTube Shorts](https://www.youtube.com/@hesham-gamal/shorts).
+
+<table>
+<tr>
+<td align="center" valign="top" width="33%"><a href="01-add-a-server/README.md"><img src="01-add-a-server/image.jpg" alt="Quick Byte #01: Slow system? Add a server?" width="260"></a><br><sub><b>#01</b> · <a href="01-add-a-server/README.md">Slow system? Add a server?</a></sub></td>
+</tr>
+</table>
+
+---
+
+[← Engineering notes](../README.md) · [Follow on LinkedIn](https://www.linkedin.com/in/hesham-gamal-883905427/recent-activity/all/) · [hesham-gamal.com](https://hesham-gamal.com/#quick-bytes)
