@@ -6,10 +6,11 @@ Each note was first published on [LinkedIn](https://www.linkedin.com/in/hesham-g
 
 ## Quick Bytes
 
-Short visual tips, one a day. [See all 1 →](quick-bytes/README.md)
+Short visual tips, one a day. [See all 2 →](quick-bytes/README.md)
 
 <table>
 <tr>
+<td align="center" valign="top" width="25%"><a href="quick-bytes/02-api-styles/README.md"><img src="quick-bytes/02-api-styles/image.jpg" alt="Quick Byte #02: Which API style fits?" width="190"></a><br><sub><b>#02</b> Which API style fits?</sub></td>
 <td align="center" valign="top" width="25%"><a href="quick-bytes/01-add-a-server/README.md"><img src="quick-bytes/01-add-a-server/image.jpg" alt="Quick Byte #01: Slow system? Add a server?" width="190"></a><br><sub><b>#01</b> Slow system? Add a server?</sub></td>
 </tr>
 </table>
