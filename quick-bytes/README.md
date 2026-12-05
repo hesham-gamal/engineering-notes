@@ -6,6 +6,7 @@ A new one is posted on [LinkedIn](https://www.linkedin.com/in/hesham-gamal-88390
 
 <table>
 <tr>
+<td align="center" valign="top" width="33%"><a href="03-rendering-strategies/README.md"><img src="03-rendering-strategies/image.jpg" alt="Quick Byte #03: Where does the HTML get built?" width="260"></a><br><sub><b>#03</b> · <a href="03-rendering-strategies/README.md">Where does the HTML get built?</a></sub></td>
 <td align="center" valign="top" width="33%"><a href="02-api-styles/README.md"><img src="02-api-styles/image.jpg" alt="Quick Byte #02: Which API style fits?" width="260"></a><br><sub><b>#02</b> · <a href="02-api-styles/README.md">Which API style fits?</a></sub></td>
 <td align="center" valign="top" width="33%"><a href="01-add-a-server/README.md"><img src="01-add-a-server/image.jpg" alt="Quick Byte #01: Slow system? Add a server?" width="260"></a><br><sub><b>#01</b> · <a href="01-add-a-server/README.md">Slow system? Add a server?</a></sub></td>
 </tr>
