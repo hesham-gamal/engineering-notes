@@ -2,15 +2,16 @@
 
 One idea, one picture — short visual tips and comparisons on **Angular**, **React**, **Node.js**, **AI** and **architecture**, by [Hesham Gamal](https://hesham-gamal.com).
 
-A new one is posted on [LinkedIn](https://www.linkedin.com/in/hesham-gamal-883905427/recent-activity/all/) every morning and added here automatically — also on [YouTube Shorts](https://www.youtube.com/@hesham-gamal/shorts).
+A new one is posted on [LinkedIn](https://www.linkedin.com/in/hesham-gamal-883905427/recent-activity/all/) every morning and added here automatically — and in Arabic on my [Facebook Page](https://www.facebook.com/heshamgamaldev).
 
 <table>
 <tr>
+<td align="center" valign="top" width="33%"><a href="06-prompting-rag-finetuning/README.md"><img src="06-prompting-rag-finetuning/image.jpg" alt="Quick Byte #06: Prompting, RAG or fine-tuning?" width="260"></a><br><sub><b>#06</b> · <a href="06-prompting-rag-finetuning/README.md">Prompting, RAG or fine-tuning?</a></sub></td>
 <td align="center" valign="top" width="33%"><a href="05-usememo-usecallback-memo/README.md"><img src="05-usememo-usecallback-memo/image.jpg" alt="Quick Byte #05: useMemo, useCallback or memo?" width="260"></a><br><sub><b>#05</b> · <a href="05-usememo-usecallback-memo/README.md">useMemo, useCallback or memo?</a></sub></td>
 <td align="center" valign="top" width="33%"><a href="04-signal-computed-effect/README.md"><img src="04-signal-computed-effect/image.jpg" alt="Quick Byte #04: signal, computed or effect?" width="260"></a><br><sub><b>#04</b> · <a href="04-signal-computed-effect/README.md">signal, computed or effect?</a></sub></td>
-<td align="center" valign="top" width="33%"><a href="03-rendering-strategies/README.md"><img src="03-rendering-strategies/image.jpg" alt="Quick Byte #03: Where does the HTML get built?" width="260"></a><br><sub><b>#03</b> · <a href="03-rendering-strategies/README.md">Where does the HTML get built?</a></sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="33%"><a href="03-rendering-strategies/README.md"><img src="03-rendering-strategies/image.jpg" alt="Quick Byte #03: Where does the HTML get built?" width="260"></a><br><sub><b>#03</b> · <a href="03-rendering-strategies/README.md">Where does the HTML get built?</a></sub></td>
 <td align="center" valign="top" width="33%"><a href="02-api-styles/README.md"><img src="02-api-styles/image.jpg" alt="Quick Byte #02: Which API style fits?" width="260"></a><br><sub><b>#02</b> · <a href="02-api-styles/README.md">Which API style fits?</a></sub></td>
 <td align="center" valign="top" width="33%"><a href="01-add-a-server/README.md"><img src="01-add-a-server/image.jpg" alt="Quick Byte #01: Slow system? Add a server?" width="260"></a><br><sub><b>#01</b> · <a href="01-add-a-server/README.md">Slow system? Add a server?</a></sub></td>
 </tr>
