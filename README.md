@@ -6,14 +6,14 @@ Each note was first published on [LinkedIn](https://www.linkedin.com/in/hesham-g
 
 ## Quick Bytes
 
-Short visual tips, one a day. [See all 4 →](quick-bytes/README.md)
+Short visual tips, one a day. [See all 5 →](quick-bytes/README.md)
 
 <table>
 <tr>
+<td align="center" valign="top" width="25%"><a href="quick-bytes/05-usememo-usecallback-memo/README.md"><img src="quick-bytes/05-usememo-usecallback-memo/image.jpg" alt="Quick Byte #05: useMemo, useCallback or memo?" width="190"></a><br><sub><b>#05</b> useMemo, useCallback or memo?</sub></td>
 <td align="center" valign="top" width="25%"><a href="quick-bytes/04-signal-computed-effect/README.md"><img src="quick-bytes/04-signal-computed-effect/image.jpg" alt="Quick Byte #04: signal, computed or effect?" width="190"></a><br><sub><b>#04</b> signal, computed or effect?</sub></td>
 <td align="center" valign="top" width="25%"><a href="quick-bytes/03-rendering-strategies/README.md"><img src="quick-bytes/03-rendering-strategies/image.jpg" alt="Quick Byte #03: Where does the HTML get built?" width="190"></a><br><sub><b>#03</b> Where does the HTML get built?</sub></td>
 <td align="center" valign="top" width="25%"><a href="quick-bytes/02-api-styles/README.md"><img src="quick-bytes/02-api-styles/image.jpg" alt="Quick Byte #02: Which API style fits?" width="190"></a><br><sub><b>#02</b> Which API style fits?</sub></td>
-<td align="center" valign="top" width="25%"><a href="quick-bytes/01-add-a-server/README.md"><img src="quick-bytes/01-add-a-server/image.jpg" alt="Quick Byte #01: Slow system? Add a server?" width="190"></a><br><sub><b>#01</b> Slow system? Add a server?</sub></td>
 </tr>
 </table>
 
