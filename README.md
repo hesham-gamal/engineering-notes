@@ -21,6 +21,7 @@ Short visual tips, one a day. [See all 7 →](quick-bytes/README.md)
 
 | Date | Note | Topic | |
 |---|---|---|---|
+| Dec 9, 2026 | [Role-based access in the UI](notes/2026-12-09-rbac-in-the-ui/README.md) | Architecture | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7536338897903976448/) |
 | Dec 4, 2026 | [I started a YouTube channel](notes/2026-12-04-yt01-channel-launch/README.md) | Career | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7534517553604366336/) |
 | Dec 3, 2026 | [Building for Arabic & English #1](notes/2026-12-03-arabic-english-rtl-1/README.md) | Frontend | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7534256704780214272/) |
 | Dec 2, 2026 | [Five things to get right in any LLM chat interface](notes/2026-12-02-streaming-ai-chat/README.md) | AI | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7533829811685793792/) |
