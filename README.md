@@ -6,14 +6,14 @@ Each note was first published on [LinkedIn](https://www.linkedin.com/in/hesham-g
 
 ## Quick Bytes
 
-Short visual tips, one a day. [See all 7 →](quick-bytes/README.md)
+Short visual tips, one a day. [See all 8 →](quick-bytes/README.md)
 
 <table>
 <tr>
+<td align="center" valign="top" width="25%"><a href="quick-bytes/09-sessions-jwt-oauth/README.md"><img src="quick-bytes/09-sessions-jwt-oauth/image.jpg" alt="Quick Byte #09: Sessions, JWT or OAuth?" width="190"></a><br><sub><b>#09</b> Sessions, JWT or OAuth?</sub></td>
 <td align="center" valign="top" width="25%"><a href="quick-bytes/07-workers-cluster-child/README.md"><img src="quick-bytes/07-workers-cluster-child/image.jpg" alt="Quick Byte #07: Workers, cluster or child process?" width="190"></a><br><sub><b>#07</b> Workers, cluster or child process?</sub></td>
 <td align="center" valign="top" width="25%"><a href="quick-bytes/06-prompting-rag-finetuning/README.md"><img src="quick-bytes/06-prompting-rag-finetuning/image.jpg" alt="Quick Byte #06: Prompting, RAG or fine-tuning?" width="190"></a><br><sub><b>#06</b> Prompting, RAG or fine-tuning?</sub></td>
 <td align="center" valign="top" width="25%"><a href="quick-bytes/05-usememo-usecallback-memo/README.md"><img src="quick-bytes/05-usememo-usecallback-memo/image.jpg" alt="Quick Byte #05: useMemo, useCallback or memo?" width="190"></a><br><sub><b>#05</b> useMemo, useCallback or memo?</sub></td>
-<td align="center" valign="top" width="25%"><a href="quick-bytes/04-signal-computed-effect/README.md"><img src="quick-bytes/04-signal-computed-effect/image.jpg" alt="Quick Byte #04: signal, computed or effect?" width="190"></a><br><sub><b>#04</b> signal, computed or effect?</sub></td>
 </tr>
 </table>
 
