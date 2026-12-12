@@ -10,7 +10,6 @@ Which one do you use the most?
 
 ▶ YouTube: https://www.youtube.com/@hesham-gamal
 🌐 Website: https://hesham-gamal.com
-📘 Facebook: https://www.facebook.com/heshamgamaldev
 
 #SystemDesign #Caching #Backend
 

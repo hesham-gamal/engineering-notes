@@ -10,7 +10,6 @@ In your apps, does the UI check roles or permissions?
 
 ▶ YouTube: https://www.youtube.com/@hesham-gamal
 🌐 Website: https://hesham-gamal.com
-📘 Facebook: https://www.facebook.com/heshamgamaldev
 
 #WebSecurity #Angular #SoftwareArchitecture #FrontendDevelopment
 

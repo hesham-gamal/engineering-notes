@@ -10,7 +10,6 @@ What does your current project use?
 
 ▶ YouTube: https://www.youtube.com/@hesham-gamal
 🌐 Website: https://hesham-gamal.com
-📘 Facebook: https://www.facebook.com/heshamgamaldev
 
 #WebSecurity #OAuth #Authentication
 
