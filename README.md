@@ -21,6 +21,7 @@ Short visual tips, one a day. [See all 9 →](quick-bytes/README.md)
 
 | Date | Note | Topic | |
 |---|---|---|---|
+| Dec 12, 2026 | [httpResource vs HttpClient + RxJS](notes/2026-12-12-httpresource-vs-httpclient/README.md) | Frontend | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7537426042135937024/) |
 | Dec 9, 2026 | [Role-based access in the UI](notes/2026-12-09-rbac-in-the-ui/README.md) | Architecture | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7536338897903976448/) |
 | Dec 4, 2026 | [I started a YouTube channel](notes/2026-12-04-yt01-channel-launch/README.md) | Career | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7534517553604366336/) |
 | Dec 3, 2026 | [Building for Arabic & English #1](notes/2026-12-03-arabic-english-rtl-1/README.md) | Frontend | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7534256704780214272/) |
