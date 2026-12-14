@@ -21,6 +21,7 @@ Short visual tips, one a day. [See all 11 →](quick-bytes/README.md)
 
 | Date | Note | Topic | |
 |---|---|---|---|
+| Dec 14, 2026 | [Promote YouTube video 16 (16 - Shipping an LLM Feature)](notes/2026-12-14-yt16-shipping-an-llm-feature/README.md) | Engineering | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7538256519411257347/) |
 | Dec 13, 2026 | [Promote YouTube video 02 (02 - Frontend Architecture for Multi-Role Platforms)](notes/2026-12-13-yt02-frontend-architecture-for-multi-role-pla/README.md) | Engineering | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7537894134427095041/) |
 | Dec 12, 2026 | [Promote YouTube video 01 (01 - 5 Things to Get Right in Any LLM Chat Interface)](notes/2026-12-12-yt01-5-things-to-get-right-in-any-llm-chat-in/README.md) | Engineering | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7537531733903286272/) |
 | Dec 12, 2026 | [httpResource vs HttpClient + RxJS](notes/2026-12-12-httpresource-vs-httpclient/README.md) | Frontend | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7537426042135937024/) |
