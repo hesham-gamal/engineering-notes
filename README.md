@@ -6,14 +6,14 @@ Each note was first published on [LinkedIn](https://www.linkedin.com/in/hesham-g
 
 ## Quick Bytes
 
-Short visual tips, one a day. [See all 11 →](quick-bytes/README.md)
+Short visual tips, one a day. [See all 12 →](quick-bytes/README.md)
 
 <table>
 <tr>
+<td align="center" valign="top" width="25%"><a href="quick-bytes/12-llm-settings/README.md"><img src="quick-bytes/12-llm-settings/image.jpg" alt="Quick Byte #12: Four LLM terms, explained" width="190"></a><br><sub><b>#12</b> Four LLM terms, explained</sub></td>
 <td align="center" valign="top" width="25%"><a href="quick-bytes/11-server-client-components/README.md"><img src="quick-bytes/11-server-client-components/image.jpg" alt="Quick Byte #11: Server or Client Component?" width="190"></a><br><sub><b>#11</b> Server or Client Component?</sub></td>
 <td align="center" valign="top" width="25%"><a href="quick-bytes/10-defer-triggers/README.md"><img src="quick-bytes/10-defer-triggers/image.jpg" alt="Quick Byte #10: Which @defer trigger?" width="190"></a><br><sub><b>#10</b> Which @defer trigger?</sub></td>
 <td align="center" valign="top" width="25%"><a href="quick-bytes/08-caching-strategies/README.md"><img src="quick-bytes/08-caching-strategies/image.jpg" alt="Quick Byte #08: Four caching strategies" width="190"></a><br><sub><b>#08</b> Four caching strategies</sub></td>
-<td align="center" valign="top" width="25%"><a href="quick-bytes/09-sessions-jwt-oauth/README.md"><img src="quick-bytes/09-sessions-jwt-oauth/image.jpg" alt="Quick Byte #09: Sessions, JWT or OAuth?" width="190"></a><br><sub><b>#09</b> Sessions, JWT or OAuth?</sub></td>
 </tr>
 </table>
 
