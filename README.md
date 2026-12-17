@@ -21,6 +21,7 @@ Short visual tips, one a day. [See all 13 →](quick-bytes/README.md)
 
 | Date | Note | Topic | |
 |---|---|---|---|
+| Dec 17, 2026 | [Promote YouTube video 19 (19 - Make a Slow Web App Fast)](notes/2026-12-17-yt19-make-a-slow-web-app-fast/README.md) | Engineering | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7539343686711689216/) |
 | Dec 16, 2026 | [Promote YouTube video 18 (18 - XSS, CSRF and CORS)](notes/2026-12-16-yt18-xss-csrf-and-cors/README.md) | Engineering | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7538981302264446976/) |
 | Dec 16, 2026 | [SSO with Active Directory in an SPA](notes/2026-12-16-sso-spa-flow/README.md) | Architecture | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:ugcPost:7538875606386593792/) |
 | Dec 15, 2026 | [Promote YouTube video 17 (17 - Design Systems That Scale)](notes/2026-12-15-yt17-design-systems-that-scale/README.md) | Engineering | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7538618919541149696/) |
