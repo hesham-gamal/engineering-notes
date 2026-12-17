@@ -6,14 +6,14 @@ Each note was first published on [LinkedIn](https://www.linkedin.com/in/hesham-g
 
 ## Quick Bytes
 
-Short visual tips, one a day. [See all 12 →](quick-bytes/README.md)
+Short visual tips, one a day. [See all 13 →](quick-bytes/README.md)
 
 <table>
 <tr>
+<td align="center" valign="top" width="25%"><a href="quick-bytes/13-http-error-codes/README.md"><img src="quick-bytes/13-http-error-codes/image.jpg" alt="Quick Byte #13: 400, 401, 403, 409 or 422?" width="190"></a><br><sub><b>#13</b> 400, 401, 403, 409 or 422?</sub></td>
 <td align="center" valign="top" width="25%"><a href="quick-bytes/12-llm-settings/README.md"><img src="quick-bytes/12-llm-settings/image.jpg" alt="Quick Byte #12: Four LLM terms, explained" width="190"></a><br><sub><b>#12</b> Four LLM terms, explained</sub></td>
 <td align="center" valign="top" width="25%"><a href="quick-bytes/11-server-client-components/README.md"><img src="quick-bytes/11-server-client-components/image.jpg" alt="Quick Byte #11: Server or Client Component?" width="190"></a><br><sub><b>#11</b> Server or Client Component?</sub></td>
 <td align="center" valign="top" width="25%"><a href="quick-bytes/10-defer-triggers/README.md"><img src="quick-bytes/10-defer-triggers/image.jpg" alt="Quick Byte #10: Which @defer trigger?" width="190"></a><br><sub><b>#10</b> Which @defer trigger?</sub></td>
-<td align="center" valign="top" width="25%"><a href="quick-bytes/08-caching-strategies/README.md"><img src="quick-bytes/08-caching-strategies/image.jpg" alt="Quick Byte #08: Four caching strategies" width="190"></a><br><sub><b>#08</b> Four caching strategies</sub></td>
 </tr>
 </table>
 
