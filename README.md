@@ -21,6 +21,7 @@ Short visual tips, one a day. [See all 14 →](quick-bytes/README.md)
 
 | Date | Note | Topic | |
 |---|---|---|---|
+| Dec 19, 2026 | [Where RxJS still wins in a signals world](notes/2026-12-19-where-rxjs-still-wins/README.md) | Frontend | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7539964287549632512/) |
 | Dec 18, 2026 | [Promote YouTube video 20 (20 - TypeScript Patterns for Safer APIs)](notes/2026-12-18-yt20-typescript-patterns-for-safer-apis/README.md) | Engineering | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7539706061700767746/) |
 | Dec 17, 2026 | [Promote YouTube video 19 (19 - Make a Slow Web App Fast)](notes/2026-12-17-yt19-make-a-slow-web-app-fast/README.md) | Engineering | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7539343686711689216/) |
 | Dec 16, 2026 | [Promote YouTube video 18 (18 - XSS, CSRF and CORS)](notes/2026-12-16-yt18-xss-csrf-and-cors/README.md) | Engineering | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7538981302264446976/) |
