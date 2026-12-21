@@ -6,14 +6,14 @@ Each note was first published on [LinkedIn](https://www.linkedin.com/in/hesham-g
 
 ## Quick Bytes
 
-Short visual tips, one a day. [See all 15 →](quick-bytes/README.md)
+Short visual tips, one a day. [See all 16 →](quick-bytes/README.md)
 
 <table>
 <tr>
+<td align="center" valign="top" width="25%"><a href="quick-bytes/16-react-effects/README.md"><img src="quick-bytes/16-react-effects/image.jpg" alt="Quick Byte #16: Effect, layout effect or neither?" width="190"></a><br><sub><b>#16</b> Effect, layout effect or neither?</sub></td>
 <td align="center" valign="top" width="25%"><a href="quick-bytes/15-tool-calling/README.md"><img src="quick-bytes/15-tool-calling/image.jpg" alt="Quick Byte #15: How tool calling works" width="190"></a><br><sub><b>#15</b> How tool calling works</sub></td>
 <td align="center" valign="top" width="25%"><a href="quick-bytes/14-angular-control-flow/README.md"><img src="quick-bytes/14-angular-control-flow/image.jpg" alt="Quick Byte #14: @if, @for, @switch and @let" width="190"></a><br><sub><b>#14</b> @if, @for, @switch and @let</sub></td>
 <td align="center" valign="top" width="25%"><a href="quick-bytes/13-http-error-codes/README.md"><img src="quick-bytes/13-http-error-codes/image.jpg" alt="Quick Byte #13: 400, 401, 403, 409 or 422?" width="190"></a><br><sub><b>#13</b> 400, 401, 403, 409 or 422?</sub></td>
-<td align="center" valign="top" width="25%"><a href="quick-bytes/12-llm-settings/README.md"><img src="quick-bytes/12-llm-settings/image.jpg" alt="Quick Byte #12: Four LLM terms, explained" width="190"></a><br><sub><b>#12</b> Four LLM terms, explained</sub></td>
 </tr>
 </table>
 
