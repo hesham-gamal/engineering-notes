@@ -21,6 +21,7 @@ Short visual tips, one a day. [See all 16 →](quick-bytes/README.md)
 
 | Date | Note | Topic | |
 |---|---|---|---|
+| Dec 21, 2026 | [Promote YouTube video 05 (05 - RAG Explained for Frontend Engineers)](notes/2026-12-21-yt05-rag-explained-for-frontend-engineers/README.md) | Engineering | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7540793226107179008/) |
 | Dec 20, 2026 | [Promote YouTube video 04 (04 - Prompt Injection)](notes/2026-12-20-yt04-prompt-injection/README.md) | Engineering | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7540430847590449153/) |
 | Dec 19, 2026 | [Promote YouTube video 03 (03 - Angular Signal Forms)](notes/2026-12-19-yt03-angular-signal-forms/README.md) | Engineering | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7540108167108534272/) |
 | Dec 19, 2026 | [Where RxJS still wins in a signals world](notes/2026-12-19-where-rxjs-still-wins/README.md) | Frontend | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7539964287549632512/) |
