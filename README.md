@@ -21,6 +21,7 @@ Short visual tips, one a day. [See all 16 →](quick-bytes/README.md)
 
 | Date | Note | Topic | |
 |---|---|---|---|
+| Dec 22, 2026 | [RAG explained for frontend engineers](notes/2026-12-22-rag-for-frontend-engineers/README.md) | AI | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:ugcPost:7541049931877355520/) |
 | Dec 21, 2026 | [Promote YouTube video 05 (05 - RAG Explained for Frontend Engineers)](notes/2026-12-21-yt05-rag-explained-for-frontend-engineers/README.md) | Engineering | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7540793226107179008/) |
 | Dec 20, 2026 | [Promote YouTube video 04 (04 - Prompt Injection)](notes/2026-12-20-yt04-prompt-injection/README.md) | Engineering | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7540430847590449153/) |
 | Dec 19, 2026 | [Promote YouTube video 03 (03 - Angular Signal Forms)](notes/2026-12-19-yt03-angular-signal-forms/README.md) | Engineering | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7540108167108534272/) |
