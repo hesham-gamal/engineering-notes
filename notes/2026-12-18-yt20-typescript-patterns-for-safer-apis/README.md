@@ -1,4 +1,4 @@
-# Promote YouTube video 20 (20 - TypeScript Patterns for Safer APIs)
+# Video: TypeScript Patterns for Safer APIs
 
 `Engineering` · Dec 18, 2026 · [Originally posted on LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7539706061700767746/)
 

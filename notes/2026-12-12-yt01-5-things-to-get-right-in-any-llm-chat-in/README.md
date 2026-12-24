@@ -1,4 +1,4 @@
-# Promote YouTube video 01 (01 - 5 Things to Get Right in Any LLM Chat Interface)
+# Video: 5 Things to Get Right in Any LLM Chat Interface
 
 `Engineering` · Dec 12, 2026 · [Originally posted on LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7537531733903286272/)
 

@@ -1,4 +1,4 @@
-# Promote YouTube video 04 (04 - Prompt Injection)
+# Video: Prompt Injection
 
 `Engineering` · Dec 20, 2026 · [Originally posted on LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7540430847590449153/)
 

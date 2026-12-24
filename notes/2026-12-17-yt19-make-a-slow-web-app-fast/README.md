@@ -1,4 +1,4 @@
-# Promote YouTube video 19 (19 - Make a Slow Web App Fast)
+# Video: Make a Slow Web App Fast
 
 `Engineering` · Dec 17, 2026 · [Originally posted on LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7539343686711689216/)
 

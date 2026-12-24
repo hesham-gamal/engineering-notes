@@ -1,4 +1,4 @@
-# Promote YouTube video 18 (18 - XSS, CSRF and CORS)
+# Video: XSS, CSRF and CORS
 
 `Engineering` · Dec 16, 2026 · [Originally posted on LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7538981302264446976/)
 

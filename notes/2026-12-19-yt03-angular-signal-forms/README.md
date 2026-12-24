@@ -1,4 +1,4 @@
-# Promote YouTube video 03 (03 - Angular Signal Forms)
+# Video: Angular Signal Forms
 
 `Engineering` · Dec 19, 2026 · [Originally posted on LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7540108167108534272/)
 

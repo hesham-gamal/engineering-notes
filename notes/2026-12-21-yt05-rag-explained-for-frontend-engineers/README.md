@@ -1,4 +1,4 @@
-# Promote YouTube video 05 (05 - RAG Explained for Frontend Engineers)
+# Video: RAG Explained for Frontend Engineers
 
 `Engineering` · Dec 21, 2026 · [Originally posted on LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7540793226107179008/)
 

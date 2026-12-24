@@ -1,4 +1,4 @@
-# Promote YouTube video 06 (06 - Single Sign-On in a SPA)
+# Video: Single Sign-On in a SPA
 
 `Engineering` · Dec 22, 2026 · [Originally posted on LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7541155631576162306/)
 

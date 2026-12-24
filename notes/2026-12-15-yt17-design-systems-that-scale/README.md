@@ -1,4 +1,4 @@
-# Promote YouTube video 17 (17 - Design Systems That Scale)
+# Video: Design Systems That Scale
 
 `Engineering` · Dec 15, 2026 · [Originally posted on LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7538618919541149696/)
 

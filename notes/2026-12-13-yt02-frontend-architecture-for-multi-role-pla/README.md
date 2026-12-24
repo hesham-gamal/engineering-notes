@@ -1,4 +1,4 @@
-# Promote YouTube video 02 (02 - Frontend Architecture for Multi-Role Platforms)
+# Video: Frontend Architecture for Multi-Role Platforms
 
 `Engineering` · Dec 13, 2026 · [Originally posted on LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7537894134427095041/)
 
