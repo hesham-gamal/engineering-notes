@@ -21,6 +21,7 @@ Short visual tips, one a day. [See all 19 →](quick-bytes/README.md)
 
 | Date | Note | Topic | |
 |---|---|---|---|
+| Dec 26, 2026 | [switchMap, mergeMap, concatMap, exhaustMap by UI scenario](notes/2026-12-26-rxjs-flattening-operators/README.md) | Frontend | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:ugcPost:7542520133202747392/) |
 | Dec 25, 2026 | [Video: Arabic & English Interfaces](notes/2026-12-25-yt09-arabic-english-interfaces/README.md) | Engineering | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7542293982689648642/) |
 | Dec 24, 2026 | [Video: Streaming LLM Answers to the Browser](notes/2026-12-24-yt08-streaming-llm-answers-to-the-browser/README.md) | Engineering | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7541880411799482368/) |
 | Dec 23, 2026 | [Video: Backend-for-Frontend](notes/2026-12-23-yt07-backend-for-frontend/README.md) | Engineering | [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7541518019991252992/) |
